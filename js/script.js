@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://sample-todo-app-backend.vercel.app';
 
 // Fetch all todos
 async function fetchTodos() {
